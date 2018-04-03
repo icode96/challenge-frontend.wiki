@@ -1,6 +1,11 @@
 ### Task
 ***
-* This challenge is designed to test your familiarity with ReactJS, RESTful APIs, ES5, ES6 and overall coding standards and good practices. You will be required to create a single page application on ReactJS to manage a user profile.
+>  This challenge is designed to test your familiarity with ReactJS, RESTful APIs, ES5, ES6 and overall coding standards and good practices. You will be required to create a single page application on ReactJS to manage a user profile.
+
+### Deployed URL at Heroku
+***
+    > https://naveen-challenge-frontend.herokuapp.com/
+ [Live Preview](https://naveen-challenge-frontend.herokuapp.com/)
 
 ### Deployment Instructions
 ***
