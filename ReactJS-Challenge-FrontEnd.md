@@ -1,6 +1,6 @@
 Welcome to the challenge-frontend wiki!
 
-### Setup Instructions
+### Deployment Instructions
 ***
 **Development Environment**
 * node.js version : v6.12.3
