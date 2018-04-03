@@ -1,4 +1,6 @@
-Welcome to the challenge-frontend wiki!
+### Task
+***
+* This challenge is designed to test your familiarity with ReactJS, RESTful APIs, ES5, ES6 and overall coding standards and good practices. You will be required to create a single page application on ReactJS to manage a user profile.
 
 ### Deployment Instructions
 ***
